@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9120AXI-Z
+model: C9120AXI-Z
 slug: cisco-c9120axi-z
+description: Catalyst 9120AXI-Z
 part_number: C9120AXI-Z
 u_height: 0
 is_full_depth: false

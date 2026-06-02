@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3560E-48TD-S
+model: WS-C3560E-48TD-S
 slug: cisco-ws-c3560e-48td-s
+description: Catalyst 3560E-48TD-S
 part_number: WS-C3560E-48TD-S
 is_full_depth: false
 u_height: 1

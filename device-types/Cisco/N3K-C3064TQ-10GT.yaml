@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus C3064TQ-10GT
+model: N3K-C3064TQ-10GT
 slug: cisco-n3k-c3064tq-10gt
+description: Nexus C3064TQ-10GT
 part_number: N3K-C3064TQ-10GT
 u_height: 1
 is_full_depth: false

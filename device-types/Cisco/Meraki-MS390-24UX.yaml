@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS390-24UX
-slug: cisco-meraki-ms390-24ux
+model: MS390-24UX-HW
+slug: cisco-ms390-24ux-hw
+description: Meraki MS390-24UX
 part_number: MS390-24UX-HW
 u_height: 1
 is_full_depth: true

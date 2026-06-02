@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9200L-24PXG-4X
+model: C9200L-24PXG-4X
 part_number: C9200L-24PXG-4X
 slug: cisco-c9200l-24pxg-4x
+description: Catalyst 9200L-24PXG-4X
 u_height: 1
 airflow: front-to-rear
 weight: 5.44

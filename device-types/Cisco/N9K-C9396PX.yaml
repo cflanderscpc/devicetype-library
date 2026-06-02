@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 9396PX
+model: N9K-C9396PX
 slug: cisco-n9k-c9396px
 part_number: N9K-C9396PX
-description: Nexus 9300 with 48p 1/10G SFP+ and Expansion Module
+description: Nexus 9396PX
+comments: Nexus 9300 with 48p 1/10G SFP+ and Expansion Module
 front_image: true
 rear_image: true
 u_height: 2

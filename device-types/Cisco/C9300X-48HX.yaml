@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300X-48HX
+model: C9300X-48HX
 part_number: C9300X-48HX
 slug: cisco-c9300x-48hx
+description: Catalyst 9300X-48HX
 airflow: front-to-rear
 weight: 6.62
 weight_unit: kg

@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 93180YC-FX3H
+model: N9K-C93180YC-FX3H
 part_number: N9K-C93180YC-FX3H
 slug: cisco-n9k-c93180yc-fx3h
+description: Nexus 93180YC-FX3H
 u_height: 1
 is_full_depth: true
 weight: 9.52

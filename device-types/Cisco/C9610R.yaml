@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9610R
+model: C9610R
 slug: cisco-c9610r
+description: Catalyst 9610R
 part_number: C9610R
 u_height: 18
 weight: 83.5

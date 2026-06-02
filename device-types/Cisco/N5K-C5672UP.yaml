@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 5672UP
+model: N5K-C5672UP
 slug: cisco-n5k-c5672up
+description: Nexus 5672UP
 part_number: N5K-C5672UP
 u_height: 1
 is_full_depth: true

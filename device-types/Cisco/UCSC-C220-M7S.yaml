@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: UCS C220 M7S
-slug: cisco-ucs-c220-m7s
+model: UCSC-C220-M7S
+slug: cisco-ucsc-c220-m7s
+description: UCS C220 M7S
 part_number: UCSC-C220-M7S
 u_height: 1.0
 is_full_depth: true

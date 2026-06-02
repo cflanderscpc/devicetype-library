@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-48MGP-4X
+model: C1300-48MGP-4X
 slug: cisco-c1300-48mgp-4x
+description: Catalyst 1300-48MGP-4X
 part_number: C1300-48MGP-4X
 u_height: 1.0
 is_full_depth: false

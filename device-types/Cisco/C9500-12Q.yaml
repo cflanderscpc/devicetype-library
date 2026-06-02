@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9500-12Q
+model: C9500-12q
 slug: cisco-c9500-12q
+description: Catalyst 9500-12Q
 part_number: C9500-12q
 u_height: 1
 weight: 11.68

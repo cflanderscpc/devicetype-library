@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 5548P
+model: N5K-C5548P
 slug: cisco-n5k-c5548p
+description: Nexus 5548P
 part_number: N5K-C5548P
 u_height: 1
 is_full_depth: false

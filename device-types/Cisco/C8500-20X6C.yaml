@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 8500-20X6C
+model: C8500-20X6C
 slug: cisco-c8500-20x6c
+description: Catalyst 8500-20X6C
 part_number: C8500-20X6C
 u_height: 3
 is_full_depth: true

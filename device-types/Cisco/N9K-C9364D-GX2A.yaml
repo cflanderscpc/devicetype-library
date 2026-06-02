@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 9364D-GX2A
+model: N9K-C9364D-GX2A
 part_number: N9K-C9364D-GX2A
 slug: cisco-n9k-c9364d-gx2a
+description: Nexus 9364D-GX2A
 u_height: 2
 weight: 26.3
 weight_unit: kg

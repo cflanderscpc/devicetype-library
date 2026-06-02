@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300LM-24U-4Y
+model: C9300LM-24U-4y
 part_number: C9300LM-24U-4y
 slug: cisco-c9300lm-24u-4y
+description: Catalyst 9300LM-24U-4Y
 u_height: 1
 is_full_depth: true
 weight: 5.21

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst C1200-16T-2G
+model: C1200-16T-2G
 slug: cisco-c1200-16t-2g
+description: Catalyst C1200-16T-2G
 part_number: C1200-16T-2G
 comments: '[Cisco Catalyst 1200 Series Switches Data Sheet](https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1200-series-switches/nb-06-cat1200-ser-data-sheet-cte-en.html)'
 airflow: passive

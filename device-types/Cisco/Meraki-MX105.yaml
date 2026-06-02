@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX105
-slug: cisco-meraki-mx105
+model: MX105
+slug: cisco-mx105
+description: Meraki MX105
 part_number: MX105
 u_height: 1
 is_full_depth: false

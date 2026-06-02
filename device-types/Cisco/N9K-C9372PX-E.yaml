@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 9372PX-E
+model: N9K-C9372PX-E
 part_number: N9K-C9372PX-E
 slug: cisco-n9k-c9372px-e
-description: Nexus 9300 with 48p 1/10G SFP+ and 6p 40G QSFP+
+description: Nexus 9372PX-E
+comments: Nexus 9300 with 48p 1/10G SFP+ and 6p 40G QSFP+
 front_image: true
 rear_image: true
 u_height: 1

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS210-48LP
-slug: cisco-meraki-ms210-48lp
+model: MS210-48LP-HW
+slug: cisco-ms210-48lp-hw
+description: Meraki MS210-48LP
 part_number: MS210-48LP-HW
 u_height: 1
 is_full_depth: false

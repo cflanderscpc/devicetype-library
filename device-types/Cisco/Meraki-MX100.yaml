@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX100
-slug: cisco-meraki-mx100
+model: MX100
+slug: cisco-mx100
+description: Meraki MX100
 part_number: MX100
 u_height: 1
 is_full_depth: false

@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 93128TX
+model: N9K-C93128TX
 slug: cisco-n9k-c93128tx
 part_number: N9K-C93128TX
-description: Nexus 9300 with 96p 100M/1/10G-T and Expansion Module
+description: Nexus 93128TX
+comments: Nexus 9300 with 96p 100M/1/10G-T and Expansion Module
 front_image: true
 rear_image: true
 u_height: 3

@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 9364C-GX
+model: N9K-C9364C-GX
 part_number: N9K-C9364C-GX
 slug: cisco-n9k-c9364c-gx
+description: Nexus 9364C-GX
 front_image: true
 rear_image: true
 u_height: 2

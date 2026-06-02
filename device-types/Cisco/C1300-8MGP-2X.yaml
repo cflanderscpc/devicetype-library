@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-8MGP-2X
+model: C1300-8MGP-2X
 slug: cisco-c1300-8mgp-2x
+description: Catalyst 1300-8MGP-2X
 part_number: C1300-8MGP-2X
 u_height: 1.0
 is_full_depth: false

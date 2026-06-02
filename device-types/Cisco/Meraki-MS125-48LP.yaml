@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS125-48LP
-slug: cisco-meraki-ms125-48lp
+model: MS125-48LP-HW
+slug: cisco-ms125-48lp-hw
+description: Meraki MS125-48LP
 part_number: MS125-48LP-HW
 u_height: 1
 is_full_depth: false

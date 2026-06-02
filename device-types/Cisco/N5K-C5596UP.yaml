@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 5596UP
+model: N5K-C5596UP
 slug: cisco-n5k-c5596up
+description: Nexus 5596UP
 part_number: N5K-C5596UP
 u_height: 2
 is_full_depth: false

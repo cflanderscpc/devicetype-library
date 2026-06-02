@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2970G-24TS-E
+model: WS-C2970G-24TS-E
 slug: cisco-ws-c2970g-24ts-e
+description: Catalyst 2970G-24TS-E
 part_number: WS-C2970G-24TS-E
 is_full_depth: false
 u_height: 1.5

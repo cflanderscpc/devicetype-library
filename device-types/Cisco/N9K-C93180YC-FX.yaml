@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 93180YC-FX
+model: N9K-C93180YC-FX
 part_number: N9K-C93180YC-FX
 slug: cisco-n9k-c93180yc-fx
+description: Nexus 93180YC-FX
 front_image: true
 rear_image: true
 u_height: 1

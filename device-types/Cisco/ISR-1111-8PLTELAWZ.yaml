@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1111-8PLTELAWZ
+model: C1111-8PLTELAWZ
 part_number: C1111-8PLTELAWZ
-slug: cisco-isr-1111-8pltelawz
+slug: cisco-c1111-8pltelawz
+description: ISR 1111-8PLTELAWZ
 u_height: 1
 is_full_depth: false
 interfaces:

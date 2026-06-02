@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3750G-24TS-E
+model: WS-C3750G-24TS-E
 slug: cisco-ws-c3750g-24ts-e
+description: Catalyst 3750G-24TS-E
 part_number: WS-C3750G-24TS-E
 is_full_depth: false
 u_height: 1.5

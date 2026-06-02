@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-12XT-2X
+model: C1300-12XT-2X
 slug: cisco-c1300-12xt-2x
+description: Catalyst 1300-12XT-2X
 part_number: C1300-12XT-2X
 u_height: 1.0
 is_full_depth: false

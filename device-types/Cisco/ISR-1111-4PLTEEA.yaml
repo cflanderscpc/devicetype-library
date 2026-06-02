@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1111-4PLTEEA
+model: C1111-4PLTEEA
 part_number: C1111-4PLTEEA
-slug: cisco-isr-1111-4plteea
+slug: cisco-c1111-4plteea
+description: ISR 1111-4PLTEEA
 comments: '[Cisco ISR1100 and ISR1100X Series Routers Data Sheet](https://www.cisco.com/c/en/us/products/collateral/routers/1000-series-integrated-services-routers-isr/datasheet-c78-739512.html#Cisco111xISRsFlexibleWANandLANconnectivity)'
 u_height: 1
 weight: 2.04

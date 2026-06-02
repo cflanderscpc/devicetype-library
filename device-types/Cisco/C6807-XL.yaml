@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 6807-XL
+model: C6807-XL
 part_number: C6807-XL
-slug: cisco-catalyst-6807-xl
+slug: cisco-c6807-xl
+description: Catalyst 6807-XL
 u_height: 10
 weight: 62
 weight_unit: lb

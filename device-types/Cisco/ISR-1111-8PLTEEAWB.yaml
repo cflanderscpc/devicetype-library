@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1111-8PLTEEAWB
+model: C1111-8PLTEEAWB
 part_number: C1111-8PLTEEAWB
-slug: cisco-isr-1111-8plteeawb
+slug: cisco-c1111-8plteeawb
+description: ISR 1111-8PLTEEAWB
 u_height: 1
 is_full_depth: false
 interfaces:

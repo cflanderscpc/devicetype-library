@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS120-8FP
-slug: cisco-meraki-ms120-8fp
+model: MS120-8FP-HW
+slug: cisco-ms120-8fp-hw
+description: Meraki MS120-8FP
 part_number: MS120-8FP-HW
 weight: 1.55
 weight_unit: kg

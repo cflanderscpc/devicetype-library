@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 3132Q-V
+model: N3K-C3132Q-V
 slug: cisco-n3k-c3132q-v
+description: Nexus 3132Q-V
 part_number: N3K-C3132Q-V
 comments: '[Cisco Nexus 3100-V Platform Switches Datasheet](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-736608.pdf)'
 u_height: 1

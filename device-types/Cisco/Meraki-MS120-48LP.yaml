@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS120-48LP
-slug: cisco-meraki-ms120-48lp
+model: MS120-48LP-HW
+slug: cisco-ms120-48lp-hw
+description: Meraki MS120-48LP
 part_number: MS120-48LP-HW
 weight: 5.70
 weight_unit: kg

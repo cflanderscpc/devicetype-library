@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1111-8PLTEEA
+model: C1111-8PLTEEA
 part_number: C1111-8PLTEEA
-slug: cisco-isr-1111-8plteea
+slug: cisco-c1111-8plteea
+description: ISR 1111-8PLTEEA
 u_height: 1
 is_full_depth: false
 interfaces:

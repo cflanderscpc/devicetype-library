@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX84
-slug: cisco-meraki-mx84
+model: MX84
+slug: cisco-mx84
+description: Meraki MX84
 part_number: MX84
 u_height: 1
 is_full_depth: false

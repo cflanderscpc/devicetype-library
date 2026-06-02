@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX75
-slug: cisco-meraki-mx75
+model: MX75
+slug: cisco-mx75
+description: Meraki MX75
 part_number: MX75
 u_height: 1
 is_full_depth: false

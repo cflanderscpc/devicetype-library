@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: UCS C220 M5L
-slug: cisco-ucs-c220-m5l
+model: UCSC-C220-M5L
+slug: cisco-ucsc-c220-m5l
+description: UCS C220 M5L
 part_number: UCSC-C220-M5L
 u_height: 1
 airflow: front-to-rear

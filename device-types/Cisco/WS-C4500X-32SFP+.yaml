@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst C4500X-32SFP+
-slug: cisco-catalyst-c4500x-32sfpp
+model: WS-C4500X-32SFP+
+slug: cisco-ws-c4500x-32sfp-plus
+description: Catalyst C4500X-32SFP+
 part_number: WS-C4500X-32SFP+
 u_height: 1
 is_full_depth: true

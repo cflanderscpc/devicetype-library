@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: UCS 6536 Fabric Interconnect
+model: UCS-FI-6536
 slug: cisco-ucs-fi-6536
+description: UCS 6536 Fabric Interconnect
 part_number: UCS-FI-6536
 front_image: true
 rear_image: true

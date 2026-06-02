@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Aironet 3802I-Z
+model: AIR-AP3802I-Z-K9
 slug: cisco-air-ap3802i-z-k9
+description: Aironet 3802I-Z
 part_number: AIR-AP3802I-Z-K9
 comments: '[Cisco Aironet 3800 Series Access Points Data Sheet](https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-3800-series-access-points/datasheet-c78-741682.html)'
 airflow: passive

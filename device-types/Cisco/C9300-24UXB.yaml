@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300-24UXB
+model: C9300-24UXB
 part_number: C9300-24UXB
 slug: cisco-c9300-24uxb
+description: Catalyst 9300-24UXB
 u_height: 1
 is_full_depth: true
 weight: 8.25

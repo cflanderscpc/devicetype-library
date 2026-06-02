@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300-48H
+model: C9300-48H
 part_number: C9300-48H
 slug: cisco-c9300-48h
+description: Catalyst 9300-48H
 u_height: 1
 is_full_depth: true
 weight: 7.72

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 5696Q
+model: N5K-C5696Q
 slug: cisco-n5k-c5696q
+description: Nexus 5696Q
 part_number: N5K-C5696Q
 front_image: true
 rear_image: true

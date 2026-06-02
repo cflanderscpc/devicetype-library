@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst Blade Switch 3120G
+model: WS-CBS3120G-S
 slug: cisco-ws-cbs3120g-s
+description: Catalyst Blade Switch 3120G
 part_number: WS-CBS3120G-S
 u_height: 0
 is_full_depth: false

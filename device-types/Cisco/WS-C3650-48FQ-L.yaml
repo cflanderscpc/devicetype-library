@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3650-48FQ-L
+model: WS-C3650-48FQ-l
 slug: cisco-ws-c3650-48fq-l
+description: Catalyst 3650-48FQ-L
 part_number: WS-C3650-48FQ-l
 is_full_depth: false
 u_height: 1

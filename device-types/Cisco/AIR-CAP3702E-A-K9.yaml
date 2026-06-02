@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Aironet 3702E-A
+model: AIR-CAP3702E-A-K9
 slug: cisco-air-cap3702e-a-k9
+description: Aironet 3702E-A
 part_number: AIR-CAP3702E-A-K9
 comments: '[Cisco Aironet 3700 Series Access Point Data Sheet](https://www.cisco.com/c/dam/global/en_ph/solutions/smb/velocity/Downloads/ap3700_datasheet.pdf)'
 u_height: 0

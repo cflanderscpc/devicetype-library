@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-24XS
+model: C1300-24XS
 slug: cisco-c1300-24xs
+description: Catalyst 1300-24XS
 part_number: C1300-24XS
 u_height: 1.0
 is_full_depth: false

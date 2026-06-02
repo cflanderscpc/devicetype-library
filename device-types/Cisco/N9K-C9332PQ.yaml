@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 9332PQ
+model: N9K-C9332PQ
 part_number: N9K-C9332PQ
 slug: cisco-n9k-c9332pq
-description: Nexus 9300 with 32p 40G QSFP
+description: Nexus 9332PQ
+comments: Nexus 9300 with 32p 40G QSFP
 front_image: true
 rear_image: true
 u_height: 1

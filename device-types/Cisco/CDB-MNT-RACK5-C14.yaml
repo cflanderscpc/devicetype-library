@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst Digital Building 5-slot Rack Mount
-slug: cisco-catalyst-digital-building-5-slot-rack-mount
+model: CDB-MNT-RACK5-C14
+slug: cisco-cdb-mnt-rack5-c14
+description: Catalyst Digital Building 5-slot Rack Mount
 part_number: CDB-MNT-RACK5-C14
 u_height: 5
 is_full_depth: false

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR16
-slug: cisco-meraki-mr16
+model: MR16-HW
+slug: cisco-mr16-hw
+description: Meraki MR16
 part_number: MR16-HW
 u_height: 0.0
 is_full_depth: false

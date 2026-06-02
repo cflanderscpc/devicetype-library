@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR53
-slug: cisco-meraki-mr53
+model: MR53-HW
+slug: cisco-mr53-hw
+description: Meraki MR53
 part_number: MR53-HW
 is_full_depth: false
 u_height: 0

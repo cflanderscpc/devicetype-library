@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR36
-slug: cisco-meraki-mr36
+model: MR36-HW
+slug: cisco-mr36-hw
+description: Meraki MR36
 part_number: MR36-HW
 u_height: 0.0
 is_full_depth: false

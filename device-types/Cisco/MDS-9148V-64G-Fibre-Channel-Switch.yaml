@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: MDS 9148V 64G Fibre Channel Switch
-slug: cisco-mds-9148v-64g-fibre-channel-switch
+model: DS-C9148V-48EK9
+slug: cisco-ds-c9148v-48ek9
+description: MDS 9148V 64G Fibre Channel Switch
 part_number: DS-C9148V-48EK9
 u_height: 1
 is_full_depth: true

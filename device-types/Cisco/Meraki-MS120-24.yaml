@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS120-24
-slug: cisco-meraki-ms120-24
+model: MS120-24P-HW
+slug: cisco-ms120-24p-hw
+description: Meraki MS120-24
 part_number: MS120-24P-HW
 weight: 3.67
 weight_unit: kg

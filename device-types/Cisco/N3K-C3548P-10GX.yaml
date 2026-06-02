@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 3548-X
+model: N3K-C3548P-10GX
 slug: cisco-n3k-c3548p-10gx
+description: Nexus 3548-X
 part_number: N3K-C3548P-10GX
 u_height: 1
 is_full_depth: true

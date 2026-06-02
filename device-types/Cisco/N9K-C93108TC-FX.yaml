@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 93108TC-FX
+model: N9K-C93108TC-FX
 slug: cisco-n9k-c93108tc-fx
+description: Nexus 93108TC-FX
 part_number: N9K-C93108TC-FX
 front_image: true
 rear_image: true

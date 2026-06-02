@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: ESA C390
-slug: cisco-esa-c390
+model: ESA-C390-K9
+slug: cisco-esa-c390-k9
+description: ESA C390
 part_number: ESA-C390-K9
 u_height: 1
 is_full_depth: true

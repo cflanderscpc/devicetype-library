@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 9396TX
+model: N9K-C9396TX
 slug: cisco-n9k-c9396tx
 part_number: N9K-C9396TX
-description: Nexus 9300 with 48p 100M/1/10G-T and Expansion Module
+description: Nexus 9396TX
+comments: Nexus 9300 with 48p 100M/1/10G-T and Expansion Module
 u_height: 2
 weight: 10.2
 weight_unit: kg

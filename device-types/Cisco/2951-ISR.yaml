@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: 2951 ISR
+model: CISCO2951/K9
 part_number: CISCO2951/K9
-slug: cisco-2951-isr
+slug: cisco-cisco2951-k9
+description: 2951 ISR
 u_height: 2
 is_full_depth: true
 console-ports:

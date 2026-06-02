@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki CW9162
-slug: cisco-meraki-cw9162
+model: CW9162
+slug: cisco-cw9162
+description: Meraki CW9162
 part_number: CW9162
 u_height: 0.0
 is_full_depth: false

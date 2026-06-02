@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2960CPD-8TT-L
+model: WS-C2960CPD-8TT-L
 slug: cisco-ws-c2960cpd-8tt-l
+description: Catalyst 2960CPD-8TT-L
 part_number: WS-C2960CPD-8TT-L
 is_full_depth: false
 u_height: 1

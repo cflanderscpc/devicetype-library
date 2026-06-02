@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9500X-28C8D
+model: C9500X-28C8D
 slug: cisco-c9500x-28c8d
+description: Catalyst 9500X-28C8D
 part_number: C9500X-28C8D
 u_height: 1
 is_full_depth: true

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR74
-slug: cisco-meraki-mr74
+model: MR74-HW
+slug: cisco-mr74-hw
+description: Meraki MR74
 part_number: MR74-HW
 u_height: 0.0
 is_full_depth: false

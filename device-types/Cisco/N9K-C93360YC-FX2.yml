@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 93360YC-FX2
+model: N9K-C93360YC-FX2
 slug: cisco-n9k-c93360yc-fx2
+description: Nexus 93360YC-FX2
 part_number: N9K-C93360YC-FX2
 front_image: true
 rear_image: true

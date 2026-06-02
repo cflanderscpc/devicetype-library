@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 8300-1N1S-4T2X
+model: C8300-1N1S-4T2X
 slug: cisco-c8300-1n1s-4t2x
+description: Catalyst 8300-1N1S-4T2X
 part_number: C8300-1N1S-4T2X
 u_height: 1
 is_full_depth: false

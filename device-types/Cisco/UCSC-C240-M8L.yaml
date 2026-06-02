@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: UCS C240 M8L
+model: UCSC-C240-M8L
 slug: cisco-ucsc-c240-m8l
+description: UCS C240 M8L
 part_number: UCSC-C240-M8L
 u_height: 2
 comments: '[Ciisco UCS C240 M8 LFF Rack Server Data Sheet](https://www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/ucs-c240-m8-lff-rack-server.pdf)'

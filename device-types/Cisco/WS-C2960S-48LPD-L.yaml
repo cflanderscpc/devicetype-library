@@ -1,17 +1,17 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2960S-48LPD-L
+model: WS-C2960S-48LPD-L
 slug: cisco-ws-c2960s-48lpd-l
 part_number: WS-C2960S-48LPD-L
 u_height: 1
 is_full_depth: false
 airflow: front-to-rear
-description: Cisco Catalyst 2960S-48LPD-L 1U switch with 48x 1GbE PoE+ ports and 2x 10GbE SFP+ uplinks.
+description: Catalyst 2960S-48LPD-L
 weight: 10.5
 weight_unit: kg
 front_image: true
 rear_image: true
-comments: |
+comments: ' | Cisco Catalyst 2960S-48LPD-L 1U switch with 48x 1GbE PoE+ ports and 2x 10GbE SFP+ uplinks.'
   Layer 2 switch with 370W PoE budget (12 ports at 30W PoE+, 24 ports at 15.4W PoE, or 48 ports at 7.7W PoE).
   Supports optional FlexStack stacking module (C2960S-STACK, sold separately).
   Reference: https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-s-series-switches/data_sheet_c78-726680.html

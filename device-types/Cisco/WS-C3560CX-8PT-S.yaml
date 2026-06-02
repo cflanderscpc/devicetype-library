@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3560-CX-8PT-S
+model: WS-C3560CX-8PT-S
 slug: cisco-ws-c3560cx-8pt-s
+description: Catalyst 3560-CX-8PT-S
 part_number: WS-C3560CX-8PT-S
 is_full_depth: false
 u_height: 1

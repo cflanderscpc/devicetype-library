@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 8355-G2
+model: C8355-G2
 part_number: C8355-G2
 slug: cisco-c8355-g2
+description: Catalyst 8355-G2
 u_height: 1
 is_full_depth: false
 weight: 4.2

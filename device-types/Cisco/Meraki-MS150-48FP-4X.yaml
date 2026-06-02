@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS150-48FP-4X
-slug: cisco-meraki-ms150-48fp-4x
+model: MS150-48FP-4X
+slug: cisco-ms150-48fp-4x
+description: Meraki MS150-48FP-4X
 part_number: MS150-48FP-4X
 airflow: front-to-rear
 weight: 5.4

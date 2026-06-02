@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9606R
+model: C9606R
 slug: cisco-c9606r
+description: Catalyst 9606R
 part_number: C9606R
 u_height: 8
 weight: 25.36

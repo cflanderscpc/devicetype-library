@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9130AXI-B
+model: C9130AXI-B
 slug: cisco-c9130axi-b
+description: Catalyst 9130AXI-B
 part_number: C9130AXI-B
 u_height: 0
 is_full_depth: false

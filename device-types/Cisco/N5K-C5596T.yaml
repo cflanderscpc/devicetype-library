@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 5596T
+model: N5K-C5596T
 slug: cisco-n5k-c5596t
+description: Nexus 5596T
 part_number: N5K-C5596T
 u_height: 2
 is_full_depth: false

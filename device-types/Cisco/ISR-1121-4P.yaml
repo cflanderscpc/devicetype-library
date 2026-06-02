@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1121-4P
+model: C1121-4P
 part_number: C1121-4P
-slug: cisco-isr-1121-4p
+slug: cisco-c1121-4p
+description: ISR 1121-4P
 u_height: 1
 is_full_depth: false
 weight: 1.58

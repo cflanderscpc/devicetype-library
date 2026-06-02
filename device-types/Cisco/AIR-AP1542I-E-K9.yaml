@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Aironet AP1542I
+model: AIR-AP1542I-E-K9
 slug: cisco-air-ap1542i-e-k9
+description: Aironet AP1542I
 part_number: AIR-AP1542I-E-K9
 u_height: 0
 comments: '[Cisco Aironet 1540 Series Outdoor Access Points Data Sheet](https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-1540-series/datasheet-c78-738585.html#Productspecifications)'

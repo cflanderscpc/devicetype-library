@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX68
-slug: cisco-meraki-mx68
+model: MX68
+slug: cisco-mx68
+description: Meraki MX68
 part_number: MX68
 u_height: 1
 is_full_depth: false

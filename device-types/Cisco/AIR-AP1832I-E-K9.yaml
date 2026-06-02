@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Aironet 1832I-E
+model: AIR-AP1832I-E-K9
 slug: cisco-air-ap1832i-e-k9
+description: Aironet 1832I-E
 part_number: AIR-AP1832I-E-K9
 comments: '[Cisco Aironet 1830 Series Access Points Data Sheet](https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-1830-series-access-points/datasheet-c78-735582.html#Productspecifications)'
 u_height: 0

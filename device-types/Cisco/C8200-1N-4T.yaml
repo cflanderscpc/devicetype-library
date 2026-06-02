@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst C8200-1N-4T
+model: C8200-1N-4T
 slug: cisco-c8200-1n-4t
+description: Catalyst C8200-1N-4T
 part_number: C8200-1N-4T
 u_height: 1.0
 is_full_depth: false

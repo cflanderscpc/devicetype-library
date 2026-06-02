@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS125-48FP
-slug: cisco-meraki-ms125-48fp
+model: MS125-48FP-HW
+slug: cisco-ms125-48fp-hw
+description: Meraki MS125-48FP
 part_number: MS125-48FP-HW
 u_height: 1
 is_full_depth: false

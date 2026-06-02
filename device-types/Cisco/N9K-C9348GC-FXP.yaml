@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 9348GC-FXP
+model: N9K-C9348GC-FXP
 part_number: N9K-C9348GC-FXP
 slug: cisco-n9k-c9348gc-fxp
+description: Nexus 9348GC-FXP
 front_image: true
 rear_image: true
 u_height: 1

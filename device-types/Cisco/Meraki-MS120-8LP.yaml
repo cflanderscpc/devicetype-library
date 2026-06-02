@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS120-8LP
-slug: cisco-meraki-ms120-8lp
+model: MS120-8LP-HW
+slug: cisco-ms120-8lp-hw
+description: Meraki MS120-8LP
 part_number: MS120-8LP-HW
 weight: 1.25
 weight_unit: kg

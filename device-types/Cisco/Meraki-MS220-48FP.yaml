@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS220-48FP
-slug: cisco-meraki-ms220-48fp
+model: MS220-48FP-HW
+slug: cisco-ms220-48fp-hw
+description: Meraki MS220-48FP
 part_number: MS220-48FP-HW
 u_height: 1
 is_full_depth: false

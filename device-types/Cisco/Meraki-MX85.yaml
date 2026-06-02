@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX85
-slug: cisco-meraki-mx85
+model: MX85
+slug: cisco-mx85
+description: Meraki MX85
 part_number: MX85
 u_height: 1
 is_full_depth: false

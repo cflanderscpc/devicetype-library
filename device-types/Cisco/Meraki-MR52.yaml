@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR52
-slug: cisco-meraki-mr52
+model: MR52-HW
+slug: cisco-mr52-hw
+description: Meraki MR52
 part_number: MR52-HW
 is_full_depth: false
 u_height: 0

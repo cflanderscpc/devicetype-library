@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2924 XL
-slug: cisco-catalyst-2924-xl
+model: WS-C2924-XL-EN
+slug: cisco-ws-c2924-xl-en
+description: Catalyst 2924 XL
 part_number: WS-C2924-XL-EN
 u_height: 1
 weight: 3.2

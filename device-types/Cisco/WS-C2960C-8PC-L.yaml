@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2960-8PC-L
+model: WS-C2960C-8PC-L
 slug: cisco-ws-c2960c-8pc-l
+description: Catalyst 2960-8PC-L
 part_number: WS-C2960C-8PC-L
 is_full_depth: false
 u_height: 1

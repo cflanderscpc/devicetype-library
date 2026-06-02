@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-16XTS
+model: C1300-16XTS
 slug: cisco-c1300-16xts
+description: Catalyst 1300-16XTS
 part_number: C1300-16XTS
 u_height: 1.0
 is_full_depth: false

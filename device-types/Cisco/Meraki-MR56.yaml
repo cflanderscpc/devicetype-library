@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR56
-slug: cisco-meraki-mr56
+model: MR56-HW
+slug: cisco-mr56-hw
+description: Meraki MR56
 part_number: MR56-HW
 is_full_depth: false
 u_height: 0

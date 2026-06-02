@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS350-48FP
-slug: cisco-meraki-ms350-48fp
+model: MS350-48FP-HW
+slug: cisco-ms350-48fp-hw
+description: Meraki MS350-48FP
 part_number: MS350-48FP-HW
 u_height: 1
 is_full_depth: false

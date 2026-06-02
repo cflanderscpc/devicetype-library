@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS220-8P
-slug: cisco-meraki-ms220-8p
+model: MS220-8P-HW
+slug: cisco-ms220-8p-hw
+description: Meraki MS220-8P
 part_number: MS220-8P-HW
 u_height: 1
 is_full_depth: false

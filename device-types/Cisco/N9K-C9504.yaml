@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 9504
+model: N9K-C9504
 slug: cisco-n9k-c9504
+description: Nexus 9504
 part_number: N9K-C9504
 front_image: true
 rear_image: true

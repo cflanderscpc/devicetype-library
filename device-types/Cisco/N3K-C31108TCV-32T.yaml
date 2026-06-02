@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 31108TCV-32T
+model: N3K-C31108TCV-32T
 slug: cisco-n3k-c31108tcv-32t
+description: Nexus 31108TCV-32T
 part_number: N3K-C31108TCV-32T
 comments: '[Cisco Nexus 3100-V Platform Switches Datasheet](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-736608.pdf)'
 u_height: 1

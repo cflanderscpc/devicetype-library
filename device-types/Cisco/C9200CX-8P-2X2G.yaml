@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst C9200CX-8P-2X2G
+model: C9200CX-8P-2X2G
 part_number: C9200CX-8P-2X2G
 slug: cisco-c9200cx-8p-2x2g
+description: Catalyst C9200CX-8P-2X2G
 u_height: 1
 is_full_depth: false
 airflow: passive

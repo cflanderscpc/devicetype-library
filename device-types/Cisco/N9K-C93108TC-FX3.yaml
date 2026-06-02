@@ -1,9 +1,10 @@
 ---
 manufacturer: Cisco
-model: Nexus 93108TC-FX3
+model: N9K-C93108TC-FX3
 slug: cisco-n9k-c93108tc-fx3
 part_number: N9K-C93108TC-FX3
-description: 48 x 100M/1/10 Gbps BASE-T ports and 6 x 40/100 Gbps QSFP28 ports
+description: Nexus 93108TC-FX3
+comments: 48 x 100M/1/10 Gbps BASE-T ports and 6 x 40/100 Gbps QSFP28 ports
 front_image: true
 rear_image: true
 u_height: 1

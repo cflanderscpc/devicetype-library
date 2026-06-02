@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR76
-slug: cisco-meraki-mr76
+model: MR76-HW
+slug: cisco-mr76-hw
+description: Meraki MR76
 part_number: MR76-HW
 u_height: 0.0
 is_full_depth: false

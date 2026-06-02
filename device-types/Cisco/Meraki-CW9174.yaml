@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki CW9174
-slug: cisco-meraki-cw9174
+model: CW9174
+slug: cisco-cw9174
+description: Meraki CW9174
 part_number: CW9174
 u_height: 0.0
 is_full_depth: false

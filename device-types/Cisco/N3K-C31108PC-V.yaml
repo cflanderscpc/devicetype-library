@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 31108PC-V
+model: N3K-C31108PC-V
 slug: cisco-n3k-c31108pc-v
+description: Nexus 31108PC-V
 part_number: N3K-C31108PC-V
 comments: '[Cisco Nexus 3100-V Platform Switches Datasheet](https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-736608.pdf)'
 u_height: 1

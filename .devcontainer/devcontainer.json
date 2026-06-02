@@ -1,6 +1,10 @@
 {
 	"name": "netbox_devicetype-library",
 	"image": "mcr.microsoft.com/devcontainers/python:1-3.12-bullseye",
+	"containerEnv": {
+		"SSL_CERT_FILE": "/etc/ssl/certs/ca-certificates.crt",
+		"REQUESTS_CA_BUNDLE": "/etc/ssl/certs/ca-certificates.crt"
+	},
     "remoteEnv": {
         "HISTSIZE": "10000",
         "HISTFILESIZE": "20000"
@@ -10,7 +14,7 @@
 	// "forwardPorts": [],
 
 	// Use 'postCreateCommand' to run commands after the container is created.
-	"postCreateCommand": "pip install -r requirements.txt",
+	"postCreateCommand": "sudo cp ./.devcontainer/cpc-*.crt /usr/local/share/ca-certificates/ && sudo update-ca-certificates && pip install -r requirements.txt",
 
 	// Configure tool-specific properties.
 	"customizations": {

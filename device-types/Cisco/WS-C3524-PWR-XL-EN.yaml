@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst C3524-PWR-XL-EN
+model: WS-C3524-PWR-XL-EN
 slug: cisco-ws-c3524-pwr-xl-en
+description: Catalyst C3524-PWR-XL-EN
 part_number: WS-C3524-PWR-XL-EN
 u_height: 1.0
 is_full_depth: false

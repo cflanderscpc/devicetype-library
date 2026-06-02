@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1121X-8P
+model: C1121X-8P
 part_number: C1121X-8P
-slug: cisco-isr-1121x-8p
+slug: cisco-c1121x-8p
+description: ISR 1121X-8P
 u_height: 1
 is_full_depth: false
 front_image: true

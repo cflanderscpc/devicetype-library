@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Nexus 56128P
+model: N5K-C56128P
 slug: cisco-n5k-c56128p
+description: Nexus 56128P
 part_number: N5K-C56128P
 u_height: 2
 is_full_depth: true

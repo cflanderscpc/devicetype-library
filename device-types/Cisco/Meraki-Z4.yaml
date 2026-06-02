@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki Z4
-slug: cisco-meraki-z4
+model: Z4-HW
+slug: cisco-z4-hw
+description: Meraki Z4
 part_number: Z4-HW
 u_height: 0
 is_full_depth: false

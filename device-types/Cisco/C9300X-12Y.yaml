@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300X-12Y
+model: C9300X-12Y
 part_number: C9300X-12Y
 slug: cisco-c9300x-12y
+description: Catalyst 9300X-12Y
 airflow: front-to-rear
 weight: 6.8
 weight_unit: kg

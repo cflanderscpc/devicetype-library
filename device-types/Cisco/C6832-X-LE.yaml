@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 6832-X-LE
+model: C6832-X-LE
 slug: cisco-c6832-x-le
+description: Catalyst 6832-X-LE
 part_number: C6832-X-LE
 u_height: 2
 is_full_depth: false

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9136I-Z
+model: C9136I-Z
 slug: cisco-c9136i-z
+description: Catalyst 9136I-Z
 part_number: C9136I-Z
 u_height: 0
 is_full_depth: false

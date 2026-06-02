@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 6880-X-LE
+model: C6880-X-LE
 slug: cisco-c6880-x-le
+description: Catalyst 6880-X-LE
 part_number: C6880-X-LE
 u_height: 5
 is_full_depth: false

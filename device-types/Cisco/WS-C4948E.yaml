@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 4948E
+model: WS-C4948E
 slug: cisco-ws-c4948e
+description: Catalyst 4948E
 part_number: WS-C4948E
 is_full_depth: false
 u_height: 1

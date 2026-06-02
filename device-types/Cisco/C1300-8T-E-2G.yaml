@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-8T-E-2G
+model: C1300-8T-E-2G
 slug: cisco-c1300-8t-e-2g
+description: Catalyst 1300-8T-E-2G
 part_number: C1300-8T-E-2G
 u_height: 1.0
 is_full_depth: false

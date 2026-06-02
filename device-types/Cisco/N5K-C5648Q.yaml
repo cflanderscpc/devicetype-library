@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Nexus 5648Q Chassis
+model: N5K-C5648Q
 part_number: N5K-C5648Q
 slug: cisco-n5k-c5648q
+description: Nexus 5648Q Chassis
 u_height: 2
 is_full_depth: true
 interfaces:

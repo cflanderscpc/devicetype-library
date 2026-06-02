@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS225-48LP
-slug: cisco-meraki-ms225-48lp
+model: MS225-48LP-HW
+slug: cisco-ms225-48lp-hw
+description: Meraki MS225-48LP
 part_number: MS225-48LP-HW
 u_height: 1
 is_full_depth: false

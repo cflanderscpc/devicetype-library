@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3550-12T
+model: WS-C3550-12T
 slug: cisco-ws-c3550-12t
+description: Catalyst 3550-12T
 part_number: WS-C3550-12T
 u_height: 1
 is_full_depth: true

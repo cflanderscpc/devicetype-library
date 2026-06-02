@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 8500L-8S4X
+model: C8500L-8S4X
 slug: cisco-c8500l-8s4x
+description: Catalyst 8500L-8S4X
 part_number: C8500L-8S4X
 u_height: 1
 weight: 7.71

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: NCS 55A1-36H-S
+model: NCS-55A1-36H-S
 slug: cisco-ncs-55a1-36h-s
+description: NCS 55A1-36H-S
 part_number: NCS-55A1-36H-S
 is_full_depth: false
 u_height: 1

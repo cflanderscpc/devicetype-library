@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9200L-24PXG-2Y
+model: C9200L-24PXG-2Y
 part_number: C9200L-24PXG-2Y
 slug: cisco-c9200l-24pxg-2y
+description: Catalyst 9200L-24PXG-2Y
 u_height: 1
 airflow: front-to-rear
 weight: 5.44

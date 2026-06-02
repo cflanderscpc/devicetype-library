@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2912 XL
-slug: cisco-catalyst-2912-xl
+model: WS-C2912-XL-EN
+slug: cisco-ws-c2912-xl-en
+description: Catalyst 2912 XL
 part_number: WS-C2912-XL-EN
 u_height: 1
 weight: 3.2

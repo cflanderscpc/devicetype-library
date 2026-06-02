@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS250-48
-slug: cisco-meraki-ms250-48
+model: MS250-48-HW
+slug: cisco-ms250-48-hw
+description: Meraki MS250-48
 part_number: MS250-48-HW
 u_height: 1
 is_full_depth: false

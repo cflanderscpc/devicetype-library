@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9300-24U
+model: C9300-24U
 part_number: C9300-24U
 slug: cisco-c9300-24u
+description: Catalyst 9300-24U
 u_height: 1
 is_full_depth: true
 weight: 7.54

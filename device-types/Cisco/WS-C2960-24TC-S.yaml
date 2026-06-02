@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 2960-24TC-S
+model: WS-C2960-24TC-S
 slug: cisco-ws-c2960-24tc-s
+description: Catalyst 2960-24TC-S
 part_number: WS-C2960-24TC-S
 is_full_depth: false
 weight: 3.6

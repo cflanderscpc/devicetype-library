@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: NCS 5501-SE
+model: NCS-5501-SE
 slug: cisco-ncs-5501-se
+description: NCS 5501-SE
 part_number: NCS-5501-SE
 is_full_depth: false
 u_height: 1

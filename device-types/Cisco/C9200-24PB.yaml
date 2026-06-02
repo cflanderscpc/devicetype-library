@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9200-24PB
+model: C9200-24PB
 part_number: C9200-24PB
 slug: cisco-c9200-24pb
+description: Catalyst 9200-24PB
 u_height: 1
 is_full_depth: false
 comments: '[Cisco Catalyst 9200 Series Switches Data Sheet](https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-ser-data-sheet-cte-en.html)'

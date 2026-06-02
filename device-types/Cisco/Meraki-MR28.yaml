@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR28
-slug: cisco-meraki-mr28
+model: MR28-HW
+slug: cisco-mr28-hw
+description: Meraki MR28
 part_number: MR28-HW
 u_height: 0.0
 is_full_depth: false

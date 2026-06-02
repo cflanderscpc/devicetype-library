@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1111-8PWB
+model: C1111-8PWB
 part_number: C1111-8PWB
-slug: cisco-isr-1111-8pwb
+slug: cisco-c1111-8pwb
+description: ISR 1111-8PWB
 u_height: 1
 is_full_depth: false
 interfaces:

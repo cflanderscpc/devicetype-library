@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: ISR 1121-8P
+model: C1121-8P
 part_number: C1121-8P
-slug: cisco-isr-1121-8p
+slug: cisco-c1121-8p
+description: ISR 1121-8P
 u_height: 1
 is_full_depth: false
 weight: 1.58

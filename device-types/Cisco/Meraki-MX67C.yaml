@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MX67C
-slug: cisco-meraki-mx67c
+model: MX67C
+slug: cisco-mx67c
+description: Meraki MX67C
 part_number: MX67C
 u_height: 1
 is_full_depth: false

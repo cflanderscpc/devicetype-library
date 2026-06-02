@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: SMA M395
+model: SMA-M395
 slug: cisco-sma-m395
+description: SMA M395
 part_number: SMA-M395
 u_height: 1
 is_full_depth: true

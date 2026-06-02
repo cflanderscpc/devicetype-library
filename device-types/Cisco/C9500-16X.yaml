@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9500-16X
+model: C9500-16X
 slug: cisco-c9500-16x
+description: Catalyst 9500-16X
 part_number: C9500-16X
 u_height: 1
 is_full_depth: true

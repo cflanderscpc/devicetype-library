@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MR57
-slug: cisco-meraki-mr57
+model: MR57-HW
+slug: cisco-mr57-hw
+description: Meraki MR57
 part_number: MR57-HW
 is_full_depth: false
 u_height: 0

@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS220-24P
-slug: cisco-meraki-ms220-24p
+model: MS220-24P-HW
+slug: cisco-ms220-24p-hw
+description: Meraki MS220-24P
 part_number: MS220-24P-HW
 u_height: 1
 is_full_depth: false

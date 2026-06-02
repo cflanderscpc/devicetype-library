@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 3850-48P LAN Base
+model: WS-C3850-48P-L
 slug: cisco-ws-c3850-48p-l
+description: Catalyst 3850-48P LAN Base
 part_number: WS-C3850-48P-L
 is_full_depth: false
 u_height: 1

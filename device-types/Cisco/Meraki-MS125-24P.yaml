@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Meraki MS125-24P
-slug: cisco-meraki-ms125-24p
+model: MS125-24P-HW
+slug: cisco-ms125-24p-hw
+description: Meraki MS125-24P
 part_number: MS125-24P-HW
 u_height: 1
 is_full_depth: false

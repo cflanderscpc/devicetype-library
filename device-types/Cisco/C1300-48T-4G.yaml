@@ -1,7 +1,8 @@
 ---
 manufacturer: Cisco
-model: Catalyst 1300-48T-4G
+model: C1300-48T-4G
 slug: cisco-c1300-48t-4g
+description: Catalyst 1300-48T-4G
 part_number: C1300-48T-4G
 u_height: 1.0
 is_full_depth: false

@@ -1,8 +1,9 @@
 ---
 manufacturer: Cisco
-model: Catalyst 9200L-24P-4X
+model: C9200L-24P-4X
 part_number: C9200L-24P-4X
 slug: cisco-c9200l-24p-4x
+description: Catalyst 9200L-24P-4X
 u_height: 1
 is_full_depth: false
 weight: 4.71
